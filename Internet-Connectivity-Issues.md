@@ -32,17 +32,16 @@ Please go down this list one by one, as this is the best way to follow this guid
 7. How Is The WiFi Driver?
 8. Have We Performed A Network Reset?
 9. Hard Reset/Power Drain.
-10. Contact Internet Service Provider.
-11. Windows Restore Point.
-12. Windows Soft PC Reset.
-13. Windows Hard PC Reset.
+10. Troubleshooting With Linux
+11. Restore Point.
+12. Soft PC Reset.
+13. Hard PC Reset.
 14. Contact Manufacturer Support.
-15. Fresh Operating System Install.
+15. Fresh/Clean Operating System Install.
 
 
 
-
-## # # #  Troubleshooting Steps
+# Troubleshooting Steps
 
 1. Are Other Devices Within The Environment Accessing The Internet?
 When troubleshooting internet connectivity issues, it's important to check if other devices can connect to the internet. If other devices are online, the problem is likely specific to the device experiencing issues, which can help narrow down the troubleshooting steps. Conversely, if no devices can connect, it indicates a broader network issue, such as a problem with the modem or router. This distinction allows for more efficient troubleshooting and helps avoid unnecessary adjustments to devices that are functioning correctly. Ultimately, verifying connectivity across multiple devices is a key step in identifying and resolving internet problems effectively.
@@ -76,12 +75,13 @@ When troubleshooting internet connectivity issues, it's important to check if ot
 ## 7. How Is The WiFi Driver?
 ## 8. Have We Performed A Network Reset?
 ## 9. Hard Reset/Power Drain.
-## 10. Contact Internet Service Provider.
-## 11. Windows Restore Point.
-## 12. Windows Soft PC Reset.
-## 13. Windows Hard PC Reset.
+## 10. Troubleshooting With Linux
+## 11. Restore Point.
+## 12. Soft PC Reset.
+## 13. Hard PC Reset.
 ## 14. Contact Manufacturer Support.
-## 15. Fresh Operating System Install.
+## 15. Fresh/Clean Operating System Install.
+
 
 
 
