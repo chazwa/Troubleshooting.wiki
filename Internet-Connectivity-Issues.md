@@ -122,7 +122,7 @@ When dealing with internet connectivity issues, using nslookup and traceroute ca
 
 Step 1: Open Command Prompt
 Click on the Start Menu.
-Type cmd and press Enter.
+Type "cmd" and press Enter.
 
 Step 2: Enter the nslookup Command
 In the Command Prompt window, type nslookup followed by a space and the website URL (e.g., nslookup www.example.com).
@@ -174,11 +174,84 @@ Enter your administrator password when prompted. There will be no confirmation m
 
 ## 5. Run SFC /Scannow.
 
+Running an SFC (System File Checker) scan can help resolve internet connectivity issues by checking for and repairing corrupted system files on your computer. These system files are essential for your computer to function correctly, much like how a car needs all its parts to run smoothly. If any of these files are damaged or missing, it can lead to problems, including difficulties with connecting to the internet. The SFC scan looks for these corrupted files and replaces them with the correct versions from a backup stored on your computer. By ensuring that all system files are intact, an SFC scan can restore your internet connectivity and improve overall system performance!
+
+
 ### How to Perform SFC On Windows.
+
+Step 1: Open Command Prompt as Administrator
+Search for cmd in the Start menu, right-click on Command Prompt, and select Run as Administrator.
+
+Step 2: Run the SFC Scan
+Type sfc /scannow and press Enter. Wait for the scan to complete, which may take some time, and follow any prompts if issues are found.
+
 ### How to Perform SFC On macOS.
 
+Step 1: Open Terminal
+Press Command + Space to open Spotlight Search, type Terminal, and hit Enter to open the application.
+
+Step 2: Run the fsck Command
+Type the following command and press Enter:
+sudo fsck -fy
+Enter your administrator password when prompted. This command checks and repairs your system files.
+
 ## 6. Do You Have Ethernet Capabilities?
+
+Checking if you have Ethernet capabilities when experiencing Wi-Fi issues is important for troubleshooting. If your computer has an Ethernet port and you can connect to the internet using a wired connection, this helps isolate the problem to the wireless card or settings on your computer. A stable Ethernet connection indicates that your router is functioning properly, which rules out broader connectivity issues. By testing the Ethernet connection, you can determine if the problem lies specifically with the Wi-Fi network or the wireless adapter in your device.
+
+If you do not have an Ethernet port on your PC, consider seeking out an Ethernet adapter or utilizing a docking station that may have Ethernet capabilities. **We are looking to isolating the issue as this is the main goal in discovering if perhaps we are working with a Hardware or Software-related issue at this point in this guide!**
+
 ## 7. How Is The WiFi Driver?
+
+### Instructions For Windows.
+
+**Step 1: Access Device Manager**
+
+Right-click on the Start button (the Windows icon) located at the bottom left corner of your screen.
+From the context menu, select Device Manager.
+
+**Step 2: Locate the Wireless Adapter**
+
+In the Device Manager window, look for the section labeled Network adapters.
+Click the small arrow (or caret) next to it to expand the list of network devices.
+
+Find your wireless adapter in the list; it may be labeled as "Wi-Fi," "Wireless," or something similar.
+Check for any warning icons (like a yellow triangle) or error messages next to the adapter. These indicators suggest there may be an issue with the wireless adapter.
+
+**Step 3: Refresh the Wireless Adapter**
+
+Right-click on your wireless adapter.
+Select Disable device from the context menu. This action will temporarily turn off the adapter.
+Wait a moment, then right-click on the adapter again and choose Enable device. This will reactivate the adapter and can help resolve minor connectivity issues.
+
+**Step 4: Toggle Wi-Fi Settings/Check Taskbar for Wi-Fi Icon**
+
+Look at the bottom right corner of your taskbar for the Wi-Fi icon.
+Click on the Wi-Fi icon to open network settings.
+Toggle the Wi-Fi button off and then back on. **This simple action can often restore internet connectivity.**
+
+_**Ensure Airplane Mode is Off**_
+
+_**While you’re in this area of the taskbar, make sure that Airplane Mode is turned off. If Airplane Mode is enabled, it will disable all wireless communications, including Wi-Fi.**_
+
+Should the Refreshing the WiFi Adapter not resolve the Internet Connectivity, we will need to look into uninstall and installing the Wireless Adapter.
+
+Instructions to Uninstall The Wireless Driver.
+
+If you are still experiencing connectivity issues after these steps, you may need to uninstall and reinstall the wireless driver.
+
+Return to Device Manager.
+Right-click on your wireless adapter again and select Uninstall device from the context menu.
+
+_**Do Not Delete Driver Software**_
+
+When prompted, ensure that you do not check the box that says "Delete the driver software for this device." This keeps the driver available for reinstallation.
+
+Restart Your PC:
+After uninstalling, restart your computer. Upon rebooting, Windows will automatically detect and reinstall the wireless adapter with default settings, which can help fix any underlying issues affecting your connection.
+
+By following these steps, you should be able to diagnose and potentially resolve any issues with your wireless adapter in Windows.
+
 ## 8. Have We Performed A Network Reset?
 ## 9. Hard Reset/Power Drain.
 ## 10. Troubleshooting With Linux
