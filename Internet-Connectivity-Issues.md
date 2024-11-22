@@ -77,11 +77,15 @@ When you're having trouble with your internet connection, a simple test called a
 ### How to Ping In Windows.
 
 Step 1: Open Command Prompt
+
 Click on the Start Menu.
+
 Type "cmd" and press Enter.
 
 Step 2: Enter the Ping Command
+
 In the Command Prompt, type ping followed by a space and the website URL or IP address.
+
 Press Enter.
 
 **Successful Response**
@@ -97,12 +101,17 @@ Indicates that your device could not connect to the server. This could be due to
 ### How to Ping In macOS.
 
 Step 1: Open Terminal
+
 Click on the Finder icon.
+
 Go to Applications > Utilities.
+
 Open Terminal.
 
 Step 2: Enter the Ping Command
+
 In the Terminal window, type ping followed by a space and the website URL or IP address you want to test.
+
 Press Enter to execute the command.
 
 **Successful Response**
@@ -121,11 +130,15 @@ When dealing with internet connectivity issues, using nslookup and traceroute ca
 ### How to Use nslookup In Windows
 
 Step 1: Open Command Prompt
+
 Click on the Start Menu.
+
 Type "cmd" and press Enter.
 
 Step 2: Enter the nslookup Command
+
 In the Command Prompt window, type nslookup followed by a space and the website URL (e.g., nslookup www.example.com).
+
 Press Enter to execute the command.
 
 **Successful Resolution**
@@ -137,12 +150,17 @@ If you receive an error message stating that the server could not be found or th
 ### How to Use nslookup In macOS
 
 Step 1: Open Terminal
+
 Click on the Finder.
+
 Go to Applications > Utilities.
+
 Open Terminal.
 
 Step 2: Enter the nslookup Command
+
 In the Terminal window, type nslookup followed by a space and the website URL (e.g., nslookup www.example.com).
+
 Press Enter to execute the command.
 
 **Successful Resolution**
@@ -157,19 +175,25 @@ A DNS flush helps resolve internet connectivity issues by clearing outdated or i
 ### How to Perform DNS Flush On Windows.
 
 Step 1: Open Command Prompt as Administrator
+
 Search for "cmd" in the Start menu, right-click on it, and select Run as Administrator.
 
 Step 2: Flush the DNS Cache
+
 Type ipconfig /flushdns and press Enter. You’ll see a message confirming that the DNS cache has been successfully flushed.
 
 ### How to Perform DNS Flush On macOS.
 
 Step 1: Open Terminal
+
 Press Command + Space to open Spotlight Search, type Terminal, and open the application.
 
 Step 2: Flush the DNS Cache
-Type the following command and press Enter:
+
+Type the following command and Press Enter:
+
 sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder
+
 Enter your administrator password when prompted. There will be no confirmation message, but the DNS cache will be cleared.
 
 ## 5. Run SFC /Scannow.
@@ -180,9 +204,11 @@ Running an SFC (System File Checker) scan can help resolve internet connectivity
 ### How to Perform SFC On Windows.
 
 Step 1: Open Command Prompt as Administrator
+
 Search for cmd in the Start menu, right-click on Command Prompt, and select Run as Administrator.
 
 Step 2: Run the SFC Scan
+
 Type sfc /scannow and press Enter. Wait for the scan to complete, which may take some time, and follow any prompts if issues are found.
 
 ### How to Perform SFC On macOS.
@@ -191,8 +217,11 @@ Step 1: Open Terminal
 Press Command + Space to open Spotlight Search, type Terminal, and hit Enter to open the application.
 
 Step 2: Run the fsck Command
+
 Type the following command and press Enter:
+
 sudo fsck -fy
+
 Enter your administrator password when prompted. This command checks and repairs your system files.
 
 ## 6. Do You Have Ethernet Capabilities?
@@ -236,11 +265,12 @@ _**While you’re in this area of the taskbar, make sure that Airplane Mode is t
 
 Should the Refreshing the WiFi Adapter not resolve the Internet Connectivity, we will need to look into uninstall and installing the Wireless Adapter.
 
-Instructions to Uninstall The Wireless Driver.
+**Instructions to Uninstall The Wireless Driver.**
 
 If you are still experiencing connectivity issues after these steps, you may need to uninstall and reinstall the wireless driver.
 
 Return to Device Manager.
+
 Right-click on your wireless adapter again and select Uninstall device from the context menu.
 
 _**Do Not Delete Driver Software**_
