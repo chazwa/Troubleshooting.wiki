@@ -84,7 +84,7 @@ Type "cmd" and press Enter.
 
 Step 2: Enter the Ping Command
 
-In the Command Prompt, type ping followed by a space and the website URL or IP address.
+In the Command Prompt, type "ping" followed by a space and the website URL or IP address.
 
 Press Enter.
 
@@ -110,7 +110,7 @@ Open Terminal.
 
 Step 2: Enter the Ping Command
 
-In the Terminal window, type ping followed by a space and the website URL or IP address you want to test.
+In the Terminal window, type "ping" followed by a space and the website URL or IP address you want to test. (Example: www.google.com)
 
 Press Enter to execute the command.
 
@@ -137,7 +137,7 @@ Type "cmd" and press Enter.
 
 Step 2: Enter the nslookup Command
 
-In the Command Prompt window, type nslookup followed by a space and the website URL (e.g., nslookup www.example.com).
+In the Command Prompt window, type "nslookup" followed by a space and the website URL (e.g., nslookup www.example.com).
 
 Press Enter to execute the command.
 
@@ -159,7 +159,7 @@ Open Terminal.
 
 Step 2: Enter the nslookup Command
 
-In the Terminal window, type nslookup followed by a space and the website URL (e.g., nslookup www.example.com).
+In the Terminal window, type "nslookup" followed by a space and the website URL (e.g., nslookup www.example.com).
 
 Press Enter to execute the command.
 
@@ -180,7 +180,9 @@ Search for "cmd" in the Start menu, right-click on it, and select Run as Adminis
 
 Step 2: Flush the DNS Cache
 
-Type ipconfig /flushdns and press Enter. You’ll see a message confirming that the DNS cache has been successfully flushed.
+Type "ipconfig /flushdns" and press Enter. 
+
+You’ll see a message confirming that the DNS cache has been successfully flushed.
 
 ### How to Perform DNS Flush On macOS.
 
