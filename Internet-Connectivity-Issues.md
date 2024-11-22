@@ -43,34 +43,140 @@ Please go down this list one by one, as this is the best way to follow this guid
 
 # Troubleshooting Steps
 
-1. Are Other Devices Within The Environment Accessing The Internet?
+## 1. Are Other Devices Within The Environment Accessing The Internet?
+
 When troubleshooting internet connectivity issues, it's important to check if other devices can connect to the internet. If other devices are online, the problem is likely specific to the device experiencing issues, which can help narrow down the troubleshooting steps. Conversely, if no devices can connect, it indicates a broader network issue, such as a problem with the modem or router. This distinction allows for more efficient troubleshooting and helps avoid unnecessary adjustments to devices that are functioning correctly. Ultimately, verifying connectivity across multiple devices is a key step in identifying and resolving internet problems effectively.
 
-  a. What You Can Do Next?
-    1. Contact Your Internet Service Provider.
-      a. If you are experiencing connectivity issues and have confirmed that other devices can connect to the internet, it may be wise to contact your Internet Service Provider (ISP) for assistance. Sometimes, during security updates or maintenance, settings on the modem can be inadvertently adjusted, potentially blocking specific devices while allowing others to connect without issue. In such cases, having your ISP perform a factory reset on your modem can help resolve these conflicts. This step is important to rule out any modem-related issues, especially since a simple power drain on the modem may not always be sufficient to rectify the problem. By involving your ISP, you ensure that any underlying issues with the modem are addressed effectively.
 
-    2. Contact Your Router's Support or View Router's Hardware Manual. 
-      a.If you have the ability to configure network settings on your router, you can easily do this by accessing the router's console and adjusting the necessary settings. This may involve changing security configurations, updating firmware, or modifying access controls. If you're unable to make these adjustments or if the problem persists, it is advisable to consult the router's hardware manual for guidance. Additionally, contacting the router's customer support can be beneficial; they can assist you in performing a factory reset on the router. A factory reset will restore all settings to their default state, which may resolve any configurations that are blocking your device from accessing the network.
-      b. Here are some "Size-Fit-All" Router Settings that you can follow; however, keep in mind, that every Router's Console is different as it pertains to configuring devices that have limited or restricted access.
-        i.
-1. **Access the Router's Admin Panel**: Open a web browser and enter your router's IP address in the address bar. Common addresses include `192.168.1.1` or `192.168.0.1`. You can find this information on the router itself or in the user manual.
+### Contact Your Internet Service Provider.
 
-2. **Log In**: Enter your router's username and password. If you haven't changed these from the default, they are often set to "admin" for both fields, but it's best to verify this in your router's manual.
+If you are experiencing connectivity issues and have confirmed that other devices can connect to the internet, it may be wise to contact your Internet Service Provider (ISP) for assistance. Sometimes, during security updates or maintenance, settings on the modem can be inadvertently adjusted, potentially blocking specific devices while allowing others to connect without issue. In such cases, having your ISP perform a factory reset on your modem can help resolve these conflicts. This step is important to rule out any modem-related issues, especially since a simple power drain on the modem may not always be sufficient to rectify the problem. By involving your ISP, you ensure that any underlying issues with the modem are addressed effectively.
 
-3. **Navigate to Device Management**: Look for a section labeled something like "Connected Devices," "Device Management," or "Client List." This section displays all devices currently connected to your network.
+### Contact Your Router's Support or View Router's Hardware Manual. 
 
-4. **Find Blocked Devices**: Within the device management section, locate any options related to "Access Control," "MAC Filtering," or "Parental Controls." Here, you should see a list of blocked devices.
+If you have the ability to configure network settings on your router, you can easily do this by accessing the router's console and adjusting the necessary settings. This may involve changing security configurations, updating firmware, or modifying access controls. If you're unable to make these adjustments or if the problem persists, it is advisable to consult the router's hardware manual for guidance. Additionally, contacting the router's customer support can be beneficial; they can assist you in performing a factory reset on the router. A factory reset will restore all settings to their default state, which may resolve any configurations that are blocking your device from accessing the network.
 
-5. **Unblock the Device**: Identify the device you wish to unblock and select it. There should be an option to delete or remove it from the blocked list, often represented by an "X" or a "Delete" button.
+**Here are some "Size-Fit-All" Router Settings that you can follow that can help you discover if your device could be blocked or restricted from your Network; however, keep in mind, that every Router's Console is different as it pertains to configuring devices that have limited or restricted access. Please seek out your Router's Hardware Manual**
+  
+**Access the Router's Admin Panel**: Open a web browser and enter your router's IP address in the address bar. Common addresses include `192.168.1.1` or `192.168.0.1`. You can find this information on the router itself or in the user manual.
 
-6. **Save Changes**: After unblocking the device, ensure you save any changes made in the settings before exiting.
+**Log In**: Enter your router's username and password. If you haven't changed these from the default, they are often set to "admin" for both fields, but it's best to verify this in your router's manual.
+
+**Navigate to Device Management**: Look for a section labeled something like "Connected Devices," "Device Management," or "Client List." This section displays all devices currently connected to your network.
+
+**Find Blocked Devices**: Within the device management section, locate any options related to "Access Control," "MAC Filtering," or "Parental Controls." Here, you should see a list of blocked devices.
+
+**Unblock the Device**: Identify the device you wish to unblock and select it. There should be an option to delete or remove it from the blocked list, often represented by an "X" or a "Delete" button.
+
+**Save Changes**: After unblocking the device, ensure you save any changes made in the settings before exiting.
 
   
 ## 2. Can We Ping The Server?
+When you're having trouble with your internet connection, a simple test called a "ping" can help. This test sends a small message from your device to a specific website to see if it can be reached. If you get a response, it means the website is up and running, and your internet connection is working properly. However, if the ping fails, it indicates that there may be an issue with the website itself or with your device. This quick test helps determine whether the problem lies with the website being down or with the PC you are using. Overall, performing a ping test is an effective way to diagnose connectivity issues and identify where the problem might be.
+
+### How to Ping In Windows.
+
+Step 1: Open Command Prompt
+Click on the Start Menu.
+Type "cmd" and press Enter.
+
+Step 2: Enter the Ping Command
+In the Command Prompt, type ping followed by a space and the website URL or IP address.
+Press Enter.
+
+**Successful Response**
+Indicates that your device successfully reached the server. The connection is working properly. So we know that the hardware is working!
+
+**Request Timed Out**
+Means your device did not receive a response from the server. The server may be down or unreachable, so now we know the hardware is working!
+
+**Destination Unreachable**
+Indicates that your device could not connect to the server. This could be due to an incorrect URL or server issues. Now we are looking at a possible hardware or software failure!
+
+
+### How to Ping In macOS.
+
+Step 1: Open Terminal
+Click on the Finder icon.
+Go to Applications > Utilities.
+Open Terminal.
+
+Step 2: Enter the Ping Command
+In the Terminal window, type ping followed by a space and the website URL or IP address you want to test.
+Press Enter to execute the command.
+
+**Successful Response**
+Indicates that your device successfully reached the server. The connection is working properly. So we know that the hardware is working!
+
+**Request Timed Out**
+Means your device did not receive a response from the server. The server may be down or unreachable, so now we know the hardware is working!
+
+**Destination Unreachable**
+Indicates that your device could not connect to the server. This could be due to an incorrect URL or server issues. Now we are looking at a possible hardware or software failure!
+
+
 ## 3. Have We Utilized Nslookup And Traceroute Tools?
+When dealing with internet connectivity issues, using nslookup and traceroute can be very helpful in figuring out what’s wrong. Nslookup checks if a website's name is correctly linked to its address, which helps identify if there are problems with finding the site. Traceroute, on the other hand, shows the path that your data takes to reach a website, highlighting any delays or stops along the way. By using these tools, you can see if the problem is with how your computer finds the website or if there are issues on the network itself. Together, they help you understand where the connection is breaking down so you can take steps to fix it.
+
+### How to Use nslookup In Windows
+
+Step 1: Open Command Prompt
+Click on the Start Menu.
+Type cmd and press Enter.
+
+Step 2: Enter the nslookup Command
+In the Command Prompt window, type nslookup followed by a space and the website URL (e.g., nslookup www.example.com).
+Press Enter to execute the command.
+
+**Successful Resolution**
+If you see an IP address returned for the website, it means your computer successfully found the website's address.  This would confirm that the hardware and software on your PC is working, so now we can isolate this down to the website's server itself.
+
+**No Response or Error Message**
+If you receive an error message stating that the server could not be found or that there was no response, this suggests a problem with the website. This could mean that the website is down or there is an issue with your internet connection or DNS settings. This would also confirm that the hardware is working appropriately, but lets continue with the Traceroute Command!
+
+### How to Use nslookup In macOS
+
+Step 1: Open Terminal
+Click on the Finder.
+Go to Applications > Utilities.
+Open Terminal.
+
+Step 2: Enter the nslookup Command
+In the Terminal window, type nslookup followed by a space and the website URL (e.g., nslookup www.example.com).
+Press Enter to execute the command.
+
+**Successful Resolution**
+If you see an IP address returned for the website, it means your computer successfully found the website's address.  This would confirm that the hardware and software on your PC is working, so now we can isolate this down to the website's server itself.
+
+**No Response or Error Message**
+If you receive an error message stating that the server could not be found or that there was no response, this suggests a problem with the website. This could mean that the website is down or there is an issue with your internet connection or DNS settings. This would also confirm that the hardware is working appropriately, but lets continue with the Traceroute Command!
+
 ## 4. Perform DNS Flush.
+A DNS flush helps resolve internet connectivity issues by clearing outdated or incorrect information stored in your device's DNS cache. Think of the DNS cache as a contact list that remembers website addresses to speed up access. Sometimes, this list can become outdated, similar to having an old phone number for a friend. When you perform a DNS flush, you're refreshing this list, prompting your computer to look up the correct website addresses from the DNS server. This process can fix problems like being unable to access certain sites, ensuring you connect to the right addresses and restoring proper internet functionality.
+
+### How to Perform DNS Flush On Windows.
+
+Step 1: Open Command Prompt as Administrator
+Search for "cmd" in the Start menu, right-click on it, and select Run as Administrator.
+
+Step 2: Flush the DNS Cache
+Type ipconfig /flushdns and press Enter. You’ll see a message confirming that the DNS cache has been successfully flushed.
+
+### How to Perform DNS Flush On macOS.
+
+Step 1: Open Terminal
+Press Command + Space to open Spotlight Search, type Terminal, and open the application.
+
+Step 2: Flush the DNS Cache
+Type the following command and press Enter:
+sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder
+Enter your administrator password when prompted. There will be no confirmation message, but the DNS cache will be cleared.
+
 ## 5. Run SFC /Scannow.
+
+### How to Perform SFC On Windows.
+### How to Perform SFC On macOS.
+
 ## 6. Do You Have Ethernet Capabilities?
 ## 7. How Is The WiFi Driver?
 ## 8. Have We Performed A Network Reset?
