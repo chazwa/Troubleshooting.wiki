@@ -9,6 +9,7 @@ Reference this guide to save time and maximize efficiency!
 To confirm if you are truly experiencing an issue with Internet Connectivity, view the Common Symptoms below!
 
 - Unable to connect to the internet.
+- Unable to connect to MULTIPLE Websites.
 - Slow internet speeds.
 - Frequent disconnections.
 - Limited or no connectivity message.
@@ -36,7 +37,7 @@ Please go down this list one by one, as this is the best way to follow this guid
 11. Restore Point.
 12. Soft PC Reset.
 13. Hard PC Reset.
-14. Contact Manufacturer Support.
+14. Contact PC Manufacturer Support. (Could This Be A Hardware Issue?)
 15. Fresh/Clean Operating System Install.
 
 
@@ -279,7 +280,6 @@ _**Do Not Delete Driver Software**_
 
 When prompted, ensure that you do not check the box that says "Delete the driver software for this device." This keeps the driver available for reinstallation.
 
-Restart Your PC:
 After uninstalling, restart your computer. Upon rebooting, Windows will automatically detect and reinstall the wireless adapter with default settings, which can help fix any underlying issues affecting your connection.
 
 By following these steps, you should be able to diagnose and potentially resolve any issues with your wireless adapter in Windows.
@@ -290,7 +290,7 @@ By following these steps, you should be able to diagnose and potentially resolve
 ## 11. Restore Point.
 ## 12. Soft PC Reset.
 ## 13. Hard PC Reset.
-## 14. Contact Manufacturer Support.
+## 14. Contact PC Manufacturer Support. (Could This Be A Hardware Issue?)
 ## 15. Fresh/Clean Operating System Install.
 
 
