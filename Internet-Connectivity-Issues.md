@@ -280,11 +280,91 @@ _**Do Not Delete Driver Software**_
 
 When prompted, ensure that you do not check the box that says "Delete the driver software for this device." This keeps the driver available for reinstallation.
 
-After uninstalling, restart your computer. Upon rebooting, Windows will automatically detect and reinstall the wireless adapter with default settings, which can help fix any underlying issues affecting your connection.
+After uninstalling, restart your computer. 
+
+Upon rebooting, Windows will automatically detect and reinstall the wireless adapter with default settings, which can help fix any underlying issues affecting your connection.
 
 By following these steps, you should be able to diagnose and potentially resolve any issues with your wireless adapter in Windows.
 
 ## 8. Have We Performed A Network Reset?
+
+Performing a network reset on your PC is essential if uninstalling and reinstalling the wireless driver does not resolve internet connectivity issues. This process reinstalls and resets all network adapters and settings to their default state, addressing potential misconfigurations that could be causing disruptions. Sometimes, the problem lies not with the drivers but with corrupted network settings that traditional troubleshooting cannot fix. A network reset clears out these problematic configurations, allowing Windows to automatically reinstall the necessary adapters and reconfigure the settings. Keep in mind that a network reset will erase all saved Wi-Fi networks and passwords, so be sure to back up any important information before proceeding.
+
+### Steps to Perform A Network Reset On Windows
+
+**Open Settings**
+Click the Start button (Windows icon) in the bottom left corner of your screen.
+Select Settings (the gear icon) from the menu.
+
+**Navigate to Network & Internet**
+In the Settings window, click on Network & Internet.
+
+**Access Status Tab**
+In the left sidebar, ensure you are on the Status tab.
+
+**Initiate Network Reset**
+Scroll down and find the Network reset option at the bottom of the page.
+Click on it to open the network reset screen.
+
+**Confirm the Reset**
+Click on the Reset now button.
+
+A prompt will appear asking you to confirm the reset; click Yes to proceed. Windows will then state that it will be restarting in 5 minutes; click Okay.
+
+_**Be Patient**_
+Although nothing may appear to be happening immediately, please be patient as Windows is working in the background. 
+
+After about 3 minutes, you will receive a notification indicating that it will shut down in 2 minutes.
+
+**Restart Your Computer**
+Your computer will automatically restart after 5 minutes, or you can restart it manually to save time.
+
+After completing these steps, your network settings will be restored to their default state, and you will need to reconnect to your Wi-Fi networks by entering your passwords again.
+
+
+### Steps to Perform A Network Reset On Windows on macOS
+
+**Open System Preferences**
+Click the **Apple menu** (the Apple icon) in the top left corner of your screen.
+
+Select **System Preferences** from the dropdown menu.
+
+**Go to Network Settings**
+
+In the System Preferences window, click on **Network**.
+
+**Remove Your Wi-Fi Connection**
+
+In the left sidebar, select **Wi-Fi**.
+
+Click the **- (minus)** button at the bottom of the list to remove the Wi-Fi connection.
+
+Confirm the action if prompted.
+
+**Re-add Your Wi-Fi Connection**
+
+Click the **+ (plus)** button at the bottom of the sidebar.
+
+From the dropdown menu, select **Wi-Fi** and click **Create**.
+
+Your Mac will create a new Wi-Fi connection.
+
+**Reconnect to Your Wi-Fi Network**
+
+After re-adding, make sure your new Wi-Fi connection is selected.
+
+Enter your Wi-Fi password when prompted to reconnect.
+
+**Apply Changes**
+
+Click the **Apply** button in the bottom right corner of the Network window to save your changes.
+
+### Final Step: Restart Your Mac (Optional)
+
+While not always necessary, restarting your Mac can help ensure that all changes take effect properly. You can do this by clicking the Apple menu and selecting **Restart**.
+
+
+
 ## 9. Hard Reset/Power Drain.
 ## 10. Troubleshooting With Linux
 ## 11. Restore Point.
